@@ -1,0 +1,8 @@
+data: {"responseId":"gem_resp_1","candidates":[{"content":{"parts":[{"thought":true,"text":"Plan step 1","thoughtSignature":"sig_part_1"}]}}]}
+
+data: {"responseId":"gem_resp_1","candidates":[{"content":{"parts":[{"thought":true,"text":" and 2"}]}}]}
+
+data: {"responseId":"gem_resp_1","candidates":[{"content":{"parts":[{"text":"Working on it."}]}}]}
+
+data: {"responseId":"gem_resp_1","candidates":[{"content":{"parts":[{"functionCall":{"name":"search_code","args":{"q":"TODO"}},"thoughtSignature":"sig_fc_1"}]},"finishReason":"STOP"}],"usageMetadata":{"promptTokenCount":90,"cachedContentTokenCount":25,"candidatesTokenCount":20,"thoughtsTokenCount":12,"totalTokenCount":122}}
+
