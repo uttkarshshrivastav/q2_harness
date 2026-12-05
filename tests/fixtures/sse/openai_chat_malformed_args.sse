@@ -1,0 +1,6 @@
+data: {"id":"chatcmpl-bad","choices":[{"index":0,"delta":{"tool_calls":[{"index":0,"id":"call_b","type":"function","function":{"name":"edit_file","arguments":"{\"path\":\"x.py\", broken"}}]},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-bad","choices":[{"index":0,"delta":{},"finish_reason":"tool_calls"}],"usage":{"prompt_tokens":50,"completion_tokens":12,"total_tokens":62}}
+
+data: [DONE]
+

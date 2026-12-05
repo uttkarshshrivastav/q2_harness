@@ -1,0 +1,8 @@
+data: {"id":"chatcmpl-shim","choices":[{"index":0,"delta":{"content":"Connect timeout, "},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-shim","choices":[{"index":0,"delta":{"content":"please try again later."},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-shim","choices":[{"index":0,"delta":{},"finish_reason":"stop"}],"usage":{"prompt_tokens":10,"completion_tokens":0,"total_tokens":10}}
+
+data: [DONE]
+
